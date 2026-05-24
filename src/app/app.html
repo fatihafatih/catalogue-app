@@ -1,0 +1,13 @@
+<!-- Lien fixe vers une page -->
+<a routerLink="/produits">Tous les produits</a>
+<!-- Lien dynamique avec paramètre (syntaxe tableau) -->
+<a [routerLink]="['/produits', 5]">Produit #5</a>
+<!-- Génère : href="/produits/5" -->
+ <!-- Dans une boucle @for -->
+@for (p of produits; track p.id) {
+<a [routerLink]="['/produits', p.id]">
+{{ p.nom }}
+</a>
+}
+<!-- Lien vers l'accueil (bouton retour) -->
+<button routerLink="/produits">← Retour à la liste</button>
